@@ -3,3 +3,4 @@
 # kgarven2009@gmail.com
 
 print("The wordle game")
+print("GG")
